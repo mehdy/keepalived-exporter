@@ -12,7 +12,7 @@ RUN make dep
 ADD . .
 RUN make build
 
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 
 COPY --from=builder /build/keepalived-exporter /bin/keepalived-exporter
 
