@@ -82,7 +82,7 @@ We support two methods to signal keepalived running in a container.
 
 This is when the keepalived is running with PID 1 in the container so we can use the standard docker API to send signal to the keepalived process.
 
-Volume docker socket (`/var/run/docker.sock`) to Keepalived Exporter cotnainer in the same path and pass the args like as using Keepalived on container
+Volume docker socket (`/var/run/docker.sock`) to Keepalived Exporter container in the same path and pass the args like as using Keepalived on container
 
 ```bash
 docker pull ghcr.io/mehdy/keepalived-exporter
