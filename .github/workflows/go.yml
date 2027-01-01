@@ -63,6 +63,6 @@ jobs:
         id: go
 
       - name: Golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           args: --timeout 3m
